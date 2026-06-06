@@ -1,0 +1,12 @@
+{
+  "name": "crm-vibecoder",
+  "version": "1.0.0",
+  "description": "NexusCRM - CRM VibeCoder landing page",
+  "scripts": {
+    "start": "serve . --listen $PORT",
+    "dev": "serve . --listen 3000"
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
